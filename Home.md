@@ -57,7 +57,7 @@ The goal of the project was not to create the best agent, but rather to experime
   * Never switches and does not pick non-damaging moves 
 * Simple Heuristic - Selects moves or switches based on some simple heuristics
   * Also selects from among non-damaging moves. e.g., self buffs
-*Expectiminimax - An agent that simulates and looks through a game tree 2 layers deep
+* Expectiminimax - An agent that simulates and looks through a game tree 2 layers deep
   * The branching factor of Pokemon is very large, which prohibits deep searches
 
 
